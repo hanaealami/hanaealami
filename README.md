@@ -16,17 +16,15 @@
 
 - **Train computer vision models and put them where people use them.** On-device skin-type classifier (TensorFlow Lite in a Flutter app, ~87% accuracy, inference under 120 ms) and a YOLOv8 car-brand detector (mAP50 0.915 on 19 brands) served through Flask.
 - **Ship ML to production-like environments.** Containerised a PyTorch / Hugging Face app, published it on Docker Hub, and deployed with nginx + Docker Compose on AWS EC2.
-- **Clean and validate real-world data.** Large map datasets at Micro AI, mining-engineering data at Madensel Veri, and annotation work that trains and evaluates search-ranking models at TELUS Digital.
+- **Work with real-world data.** Processing, analysis and computer vision on mining-engineering data at Madensel Veri, plus data cleaning, EDA and feature engineering in my own projects.
 
 ### 💼 Experience
 
 | Role | Where | When |
 |---|---|---|
 | Data and AI Team Member | Madensel Veri (mining tech) | Nov 2026 – now |
-| Multimedia Search Analyst, Turkish market | TELUS Digital (TELUS AI), remote | 2026 – now |
 | Software Engineering Intern, Deployment & Cloud | Baynal Yazılım | Aug – Sep 2026 |
 | Systems & IT Infrastructure Intern | Bilecik Şeyh Edebali University IT | Jul – Aug 2026 |
-| Data Analyst | Micro AI, remote | 2025 – 2026 |
 
 ### 🚀 Featured projects
 
@@ -55,3 +53,4 @@ Arabic & Tamazight (native) · English (C2) · French (fluent) · Turkish (C1) �
 ---
 
 <p align="center"><i>Open to Erasmus+ traineeships from September 2027. Happy to share my CV or walk you through any project.</i></p>
+
