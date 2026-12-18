@@ -26,6 +26,8 @@
 | Software Engineering Intern, Deployment & Cloud | Baynal Yazılım | Aug – Sep 2026 |
 | Systems & IT Infrastructure Intern | Bilecik Şeyh Edebali University IT | Jul – Aug 2026 |
 
+<sub>I have also worked in two remote data and AI roles (data analysis, and evaluation data for search models) that are covered by NDAs, so they are not described here. My full work history is on my CV, available on request.</sub>
+
 ### 🚀 Featured projects
 
 | Project | What it shows | Stack |
